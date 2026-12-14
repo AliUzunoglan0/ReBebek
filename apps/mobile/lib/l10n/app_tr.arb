@@ -1,0 +1,322 @@
+{
+  "@@locale": "tr",
+  "appName": "ReBebek",
+  "navExplore": "Keşfet",
+  "navSearch": "Ara",
+  "navSell": "İlan ver",
+  "navMessages": "Mesajlar",
+  "navProfile": "Profil",
+  "filterAll": "Tümü",
+  "filterSale": "Satılık",
+  "filterGift": "Hediye",
+  "searchHint": "Body, puset, masal kitabı ara…",
+  "nearbyGifts": "Yakınındaki hediyeler",
+  "featured": "Öne çıkanlar",
+  "newListings": "Yeni ilanlar",
+  "seeAll": "Tümü",
+  "emptyListings": "Şimdilik burada ilan yok.",
+  "loadMore": "Daha fazla",
+  "retry": "Tekrar dene",
+  "genericError": "Bir şeyler ters gitti.",
+  "networkError": "Sunucuya ulaşılamadı. İnternet bağlantını kontrol et.",
+  "giftBadge": "Hediye",
+  "boostedBadge": "Öne çıkan",
+  "reservedBadge": "Rezerve",
+  "soldBadge": "Satıldı",
+  "givenBadge": "Teslim edildi",
+  "price": "{amount} ₺",
+  "@price": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "distanceKm": "~{km} km",
+  "@distanceKm": {
+    "placeholders": {
+      "km": {
+        "type": "String"
+      }
+    }
+  },
+  "ageMonths": "{min}-{max} ay",
+  "@ageMonths": {
+    "placeholders": {
+      "min": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "ageYears": "{min}-{max} yaş",
+  "@ageYears": {
+    "placeholders": {
+      "min": {
+        "type": "String"
+      },
+      "max": {
+        "type": "String"
+      }
+    }
+  },
+  "conditionNewWithTags": "Yeni etiketli",
+  "conditionVeryGood": "Çok iyi",
+  "conditionGood": "İyi",
+  "conditionUsed": "Kullanılmış",
+  "genderGirl": "Kız",
+  "genderBoy": "Erkek",
+  "genderUnisex": "Unisex",
+  "deliveryHand": "Elden",
+  "deliveryShipping": "Kargo",
+  "deliveryBoth": "Elden veya kargo",
+  "factAge": "Yaş",
+  "factSize": "Beden",
+  "factGender": "Cinsiyet",
+  "factCondition": "Durum",
+  "viewsCount": "{count} görüntülenme",
+  "@viewsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "memberSince": "{year}'ten beri üye",
+  "@memberSince": {
+    "placeholders": {
+      "year": {
+        "type": "String"
+      }
+    }
+  },
+  "ratingLine": "{rating} puan · {count} değerlendirme",
+  "@ratingLine": {
+    "placeholders": {
+      "rating": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "noRatingYet": "Henüz değerlendirme yok",
+  "verified": "Doğrulanmış",
+  "giftRequestCount": "{count} kişi talep etti.",
+  "@giftRequestCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "message": "Mesaj",
+  "iWantIt": "İstiyorum",
+  "buyNow": "Satın al",
+  "requestSent": "Talebin gönderildi",
+  "requestAccepted": "Hediye sana ayrıldı",
+  "requestDeclined": "Talebin bu sefer seçilmedi",
+  "giftRequestTitle": "Neden istiyorsun?",
+  "giftRequestHint": "Örn: Ekimde doğum yapacağım, hafta içi akşam alabilirim.",
+  "send": "Gönder",
+  "cancel": "Vazgeç",
+  "ownListing": "Bu senin ilanın",
+  "manageRequests": "Talepleri gör",
+  "boostListing": "Öne çıkar",
+  "markGiven": "Teslim edildi",
+  "markSold": "Satıldı",
+  "removeListing": "Yayından kaldır",
+  "report": "Şikayet et",
+  "reportSent": "Şikayetin alındı, teşekkürler.",
+  "giftRequestsTitle": "Hediye talepleri",
+  "giftRequestsHelp": "Birini seç; seçtiğin kişiyle sohbet açılır, diğerlerine nazik bir bildirim gider.",
+  "chooseThisPerson": "Bu kişiyi seç",
+  "decline": "Reddet",
+  "noRequestsYet": "Henüz talep yok.",
+  "statusAccepted": "Seçildi",
+  "statusDeclined": "Seçilmedi",
+  "statusPending": "Bekliyor",
+  "sellTitle": "Yeni ilan",
+  "addPhoto": "Fotoğraf",
+  "photosCount": "{count} / 8",
+  "@photosCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "coverPhoto": "Kapak",
+  "listingType": "İlan tipi",
+  "typeSaleHelp": "Fiyat belirle",
+  "typeGiftHelp": "Ücretsiz ver",
+  "titleLabel": "Başlık",
+  "descriptionLabel": "Açıklama",
+  "categoryLabel": "Kategori",
+  "priceLabel": "Fiyat (₺)",
+  "ageRangeLabel": "Yaş aralığı",
+  "sizeLabel": "Beden (isteğe bağlı)",
+  "conditionLabel": "Durumu",
+  "deliveryLabel": "Teslim",
+  "cityLabel": "İl",
+  "districtLabel": "İlçe",
+  "publish": "Yayınla",
+  "published": "İlanın yayında!",
+  "requiredField": "Bu alan gerekli",
+  "photoRequired": "En az bir fotoğraf ekle",
+  "uploading": "Yükleniyor…",
+  "conversationsTitle": "Mesajlar",
+  "noConversations": "Henüz mesajın yok. Beğendiğin bir ilana yazarak başla.",
+  "typeMessage": "Mesaj yaz…",
+  "safetyTip": "Güvenliğin için kapora veya IBAN isteyen kişilere ödeme yapma. Buluşmaları kalabalık yerlerde yap.",
+  "today": "Bugün",
+  "profileTitle": "Profilim",
+  "tabActive": "Aktif",
+  "tabReserved": "Rezerve",
+  "tabClosed": "Kapanan",
+  "favorites": "Favorilerim",
+  "myOrders": "Siparişlerim",
+  "mySales": "Satışlarım",
+  "myGiftRequests": "Hediye taleplerim",
+  "logout": "Çıkış yap",
+  "deleteAccount": "Hesabımı sil",
+  "deleteAccountConfirm": "Hesabın ve ilanların kalıcı olarak silinecek. Emin misin?",
+  "privacy": "Gizlilik ve KVKK",
+  "giftsGiven": "hediye verdi",
+  "salesCount": "satış",
+  "loginTitle": "Tekrar hoş geldin",
+  "registerTitle": "Aramıza katıl",
+  "loginSubtitle": "Bebeğinin büyüdüğü eşyalara yeni bir yuva bul.",
+  "emailLabel": "E-posta",
+  "passwordLabel": "Şifre",
+  "nameLabel": "Ad soyad",
+  "login": "Giriş yap",
+  "register": "Kayıt ol",
+  "noAccount": "Hesabın yok mu? Kayıt ol",
+  "haveAccount": "Zaten üye misin? Giriş yap",
+  "passwordTooShort": "Şifre en az 8 karakter olmalı",
+  "invalidEmail": "Geçerli bir e-posta gir",
+  "termsNote": "Devam ederek Kullanım Koşulları'nı ve Aydınlatma Metni'ni kabul etmiş olursun.",
+  "loginRequired": "Bu işlem için giriş yapmalısın.",
+  "phoneTitle": "Telefonunu doğrula",
+  "phoneSubtitle": "İlan vermek ve mesajlaşmak için telefon doğrulaması gerekiyor. Numaran kimseyle paylaşılmaz.",
+  "phoneLabel": "Cep telefonu",
+  "sendCode": "Kod gönder",
+  "codeLabel": "6 haneli kod",
+  "verify": "Doğrula",
+  "devCodeHint": "Geliştirme kodu: {code}",
+  "@devCodeHint": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "phoneVerified": "Telefonun doğrulandı",
+  "checkoutTitle": "Ödeme",
+  "handDeliveryFree": "Ücretsiz",
+  "addressTitle": "Teslimat adresi",
+  "addressLine": "Adres",
+  "cardTitle": "Kart bilgileri",
+  "testMode": "Test modu",
+  "testModeNote": "Şu an gerçek ödeme alınmıyor. Kart bilgileri ReBebek sunucusuna hiç gönderilmez. Başarılı ödeme için 4242 4242 4242 4242, yetersiz bakiye için 4000 0000 0000 9995 kullan.",
+  "cardNumber": "Kart numarası",
+  "cardExpiry": "Son kullanma",
+  "cardCvv": "CVV",
+  "cardHolder": "Kart üzerindeki isim",
+  "summaryItem": "Ürün",
+  "summaryShipping": "Kargo",
+  "summaryTotal": "Toplam",
+  "escrowNote": "Paran, ürünü teslim alıp onaylayana kadar güvencede bekler.",
+  "payAmount": "{amount} ₺ öde",
+  "@payAmount": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "paymentSuccess": "Ödeme alındı! Satıcı ürünü hazırlıyor.",
+  "orderTitle": "Sipariş",
+  "orderPendingPayment": "Ödeme bekleniyor",
+  "orderPaid": "Ödendi, gönderilmeyi bekliyor",
+  "orderShipped": "Yolda",
+  "orderCompleted": "Tamamlandı",
+  "orderCancelled": "İptal edildi",
+  "markShipped": "Gönderdim",
+  "trackingCode": "Kargo takip numarası",
+  "confirmReceived": "Teslim aldım",
+  "cancelOrder": "Siparişi iptal et",
+  "sellerPayout": "Sana aktarılacak: {amount} ₺ (komisyon {fee} ₺)",
+  "@sellerPayout": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      },
+      "fee": {
+        "type": "String"
+      }
+    }
+  },
+  "noOrders": "Henüz sipariş yok.",
+  "rateTitle": "Nasıl geçti?",
+  "rateSubmit": "Değerlendir",
+  "thanksForRating": "Teşekkürler!",
+  "boostTitle": "İlanını öne çıkar",
+  "boostSubtitle": "Ana sayfadaki \"Öne çıkanlar\" alanında ve aramaların en üstünde görün.",
+  "boostMostPopular": "En çok tercih edilen",
+  "boostDays": "{days} gün",
+  "@boostDays": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "perDay": "Günlüğü {amount} ₺",
+  "@perDay": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "boostNoteExpire": "Süre bitince ilan normal sıralamada kalır",
+  "boostNoteStack": "Süren devam ederken alırsan üstüne eklenir",
+  "boostCta": "{days} gün öne çıkar · {amount} ₺",
+  "@boostCta": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "boostedUntil": "{date} tarihine kadar öne çıkarıldı",
+  "@boostedUntil": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "errAUTH_REQUIRED": "Giriş yapmalısın.",
+  "errBAD_CREDENTIALS": "E-posta veya şifre hatalı.",
+  "errEMAIL_TAKEN": "Bu e-posta ile kayıtlı bir hesap var.",
+  "errPHONE_NOT_VERIFIED": "İlan vermek için telefonunu doğrula.",
+  "errLISTING_NOT_AVAILABLE": "Bu ilan artık müsait değil.",
+  "errPAYMENT_FAILED": "Ödeme alınamadı. Kart bilgilerini kontrol et.",
+  "errTOO_MANY_REQUESTS": "Aynı anda en fazla 5 bekleyen hediye talebin olabilir.",
+  "errALREADY_REQUESTED": "Bu hediyeyi zaten talep ettin.",
+  "errCODE_INVALID": "Kod hatalı veya süresi dolmuş.",
+  "errRATE_LIMITED": "Çok fazla deneme yaptın, biraz bekle.",
+  "errVALIDATION_FAILED": "Bilgileri kontrol et.",
+  "cardInvalid": "Bilgiyi kontrol et",
+  "phoneInvalid": "+905xxxxxxxxx biçiminde gir",
+  "reviewHint": "İstersen birkaç kelime ekle"
+}

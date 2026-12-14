@@ -119,7 +119,9 @@ export class OrdersService {
   async complete(buyerId: string, orderId: string) {
     const order = await this.prisma.order.findUnique({ where: { id: orderId } });
     if (!order || order.buyerId !== buyerId) throw notFound();
-    if (order.status !== 'SHIPPED') throw new BadRequestException({ code: 'INVALID_TRANSITION', message: 'Sipariş henüz teslim edilmedi.' });
+    // Elden teslimde kargo adımı yoktur: alıcı ödemeden sonra doğrudan teslim aldığını onaylar.
+    const ready = order.status === 'SHIPPED' || (order.status === 'PAID' && order.deliveryMethod === 'HAND');
+    if (!ready) throw new BadRequestException({ code: 'INVALID_TRANSITION', message: 'Sipariş henüz teslim edilmedi.' });
     const [updated] = await this.prisma.$transaction([
       this.prisma.order.update({ where: { id: orderId }, data: { status: 'COMPLETED', completedAt: new Date() } }),
       this.prisma.listing.update({ where: { id: order.listingId }, data: { status: 'SOLD' } }),

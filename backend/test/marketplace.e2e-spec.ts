@@ -78,6 +78,19 @@ describe('satış ve ödeme', () => {
     expect(results.map((r) => r.status).sort((x, y) => x - y)).toEqual([201, 409]);
   });
 
+  it('elden teslimde alıcı ödemeden sonra kargo adımı olmadan teslim aldığını onaylar', async () => {
+    const seller = await signUp('satici4@test.rb');
+    const buyer = await signUp('alici4@test.rb');
+    const listingId = await createListing(seller, { type: 'SALE', price: 9_000 });
+    const order = await request(http).post('/v1/orders').set('authorization', `Bearer ${buyer}`)
+      .send({ listingId, deliveryMethod: 'HAND' }).expect(201);
+    await request(http).post(`/v1/orders/${order.body.id}/complete`).set('authorization', `Bearer ${buyer}`).expect(400);
+    await request(http).post(`/v1/orders/${order.body.id}/pay`).set('authorization', `Bearer ${buyer}`)
+      .send({ paymentToken: 'tok_success' }).expect(200);
+    await request(http).post(`/v1/orders/${order.body.id}/complete`).set('authorization', `Bearer ${buyer}`).expect(200);
+    expect((await prisma.listing.findUniqueOrThrow({ where: { id: listingId } })).status).toBe('SOLD');
+  });
+
   it('ödenmiş siparişin iptali iade yapar ve ilanı yayına döndürür', async () => {
     const seller = await signUp('satici3@test.rb');
     const buyer = await signUp('alici3@test.rb');
