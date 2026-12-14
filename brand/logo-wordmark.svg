@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 160" role="img" aria-label="ReBebek">
+  <!-- Yazı tipi: Fredoka SemiBold (Google Fonts, OFL). Kullanıldığı yerde font yüklü olmalı. -->
+  <g transform="translate(8 8) scale(0.28125)">
+    <rect width="512" height="512" rx="120" fill="#C93D6B"/>
+    <path d="M420.5 161 A190 190 0 1 1 351 91.5" fill="none" stroke="#FFFFFF" stroke-width="26" stroke-linecap="round"/>
+    <path d="M390 114 L334 120 L362 70 Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="10" stroke-linejoin="round"/>
+    <path d="M214 150 Q256 188 298 150 L352 172 L374 222 L334 236 L332 300 Q332 344 290 356 L278 360 Q256 336 234 360 L222 356 Q180 344 180 300 L178 236 L138 222 L160 172 Z" fill="#FFE9C2" stroke="#2B2342" stroke-width="10" stroke-linejoin="round"/>
+    <path d="M256 290 C236 276 226 262 232 250 C238 238 252 240 256 250 C260 240 274 238 280 250 C286 262 276 276 256 290 Z" fill="#C93D6B"/>
+  </g>
+  <text x="170" y="106" font-family="Fredoka, Nunito, sans-serif" font-weight="600" font-size="84" letter-spacing="-1"><tspan fill="#7B4FD1">Re</tspan><tspan fill="#C93D6B">Bebek</tspan></text>
+</svg>
